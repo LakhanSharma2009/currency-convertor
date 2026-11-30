@@ -11,4 +11,4 @@ A sleek, animated global currency converter with an interactive 3D World Globe, 
 1. Push all files (`index.html`, `README.md`, `.gitignore`) to the root of your GitHub repository.
 2. Open your repository on GitHub and go to **Settings → Pages**.
 3. Under **Build and deployment**, set **Source** to **Deploy from a branch**, **Branch** to `main`, and folder to **`/(root)`**, then click **Save**.
-4. Wait 1–2 minutes and your live website will be available at `https://<your-username>.github.io/<repo-name>/`.
+4. Wait 1–2 minutes and your live website will be available at `https://lakhansharma2009.github.io/currency-convertor/`.
